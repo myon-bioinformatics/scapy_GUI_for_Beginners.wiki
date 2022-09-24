@@ -3,6 +3,6 @@ For example, you can use "Wireshark".
 Reference: https://www.wireshark.org/download.html
 
 #How to learn Scapy
-Reference: 
+Reference: https://scapy.readthedocs.io/en/latest/usage.html
 
-![Scapy_IMAGE](https://raw.githubusercontent.com/secdev/scapy/master/doc/scapy_logo.png)
+<img src="https://raw.githubusercontent.com/secdev/scapy/master/doc/scapy_logo.png" width="150">
